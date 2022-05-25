@@ -7,20 +7,20 @@
 |1|What should be the size of bot | Compact | Objective|
 |2|How much load it should carry | About 70-100 gm| Constraint |
 |3|Whether it should move horizontal or vertical | Horizontal | Objective |
-|4|cost of the bot? | Rs 3000| Constraint |
-|5|Should it alert when extra load is put into it? | yes | Function |
+|4|Cost of the bot? | Rs 3000| Constraint |
+|5|Should it alert when extra load is put into it? | Yes | Function |
 |6|should it be unique| Unique | Objective |
 |7|Should it be more attractive | No | Objective |
-|8|Do you want warranty | yes |  Objective  |
-|9|Transporting from one place to another | yes |Function |
-|10|User friendly |yes |Objective |
+|8|Do you want warranty | Yes |  Objective  |
+|9|Transporting from one place to another | Yes |Function |
+|10|User friendly Yes |Objective |
 |11|Time for delivering the load |50-60 seconds |Constraint|
-|12|what should be size of each chamber? | To hold atleast 10 items | Constraint |
-|13|what you need to keep in chamber? |Pen or pencil, sharpner and rubber | Constraint |
-|14|how many items you need to deliver at a time? | One |Constraint|
-|15|should we deliver the items? | yes |Function |
-|16|what is the time limit to deliver the model? | Within 3 months |Constraint |
-|17|should we use battery or direct power supply? | Direct power supply |Objective |
+|12|What should be size of each chamber? | To hold atleast 10 items | Constraint |
+|13|What you need to keep in chamber? |Pen or pencil, sharpner and rubber | Constraint |
+|14|How many items you need to deliver at a time? | One |Constraint|
+|15|Should we deliver the items? | Yes |Function |
+|16|What is the time limit to deliver the model? | Within 3 months |Constraint |
+|17|Should we use battery or direct power supply? | Direct power supply |Objective |
 |18|How many chambers do you need? | Three |Constraint |
 
 ## 3.2 Identifying Client's Objectives 
