@@ -44,10 +44,8 @@ Design a automatic machine that is easy to handle and aesthetically pleasing, it
 |1|Cost of the machine should be within RS-4000	|
 |2| Dimension should be within 2ft*2ft |
 |3| Machine should work 24 hours |
-|4| Each chamber should hold atleast 10 items |	
-|5| Each chamber contain pen or pencil,sharpner,Rubber |
-|6|It should dispense one item at a time |
-|7| Machine should contain 3 chambers |	
+|4|It should dispense one item at a time |
+|5| Machine should contain 3 chambers |	
 
 ## Problem definition version 3.2 :-
 
