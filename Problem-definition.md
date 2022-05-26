@@ -47,6 +47,7 @@ Design a automatic machine that is easy to handle and aesthetically pleasing, it
 |4| Machine should contain 3 chambers |	
 
 ## Problem definition version 3.2 :-
+Design a automatic machine that should be easy to handle having dimensions 2ft*ft containing 3 chambers which is aesthetically pleasing.It should be light weight and portable costing below Rs.4000. It should work for 24 hours and should have 3 chambers.  
 
 
 ## 3.4 Identify Functions 
@@ -58,4 +59,6 @@ Design a automatic machine that is easy to handle and aesthetically pleasing, it
 |3|Alert when excess load is put|
 |4|Robot should able to detect an obstacle and stop motion immediately|
 ## problem definition version 3.3 :- 
+Design a automatic machine that should be easy to handle having dimensions 2ft*2ft containing 3 chambers which is aesthetically pleasing. It should be light weight and portable costing below Rs.4000.it should work for 24 hours and should have 3 chambers. It should have ability to carry the horizontally
+through the rope and should alert when excess load is put.It should be to detect an obstacle in front of it and stop the motion immediately.  
 
