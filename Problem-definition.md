@@ -54,7 +54,8 @@ Design a automatic machine that is easy to handle and aesthetically pleasing, it
 |sl.no |Functions|
 |----|----|
 |1|Take user choice|
-|2|Indicate the process has been completed completed|
-
+|2|Carry load horizontally through rope|
+|3|Alert when excess load is put|
+|4|Robot should able to detect an obstacle and stop motion immediately|
 ## problem definition version 3.3 :- 
 
