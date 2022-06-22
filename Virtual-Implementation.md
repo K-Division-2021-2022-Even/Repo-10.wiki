@@ -1,3 +1,12 @@
+ ## Sub systems list:
+|SI.NO| Sub system names|
+|-----|----|
+|1|Motion Control Unit|
+|2|Payload Handling|
+|3|Emergency Stop & Obstacle Detection|
+|4|Remote Control|
+
+
 # 1. 3D Model
 ![WhatsApp Image 2022-06-22 at 6 15 59 AM s](https://user-images.githubusercontent.com/105014432/174944400-1bb77a74-7aca-4bf5-8b85-566435795794.jpeg)
 
